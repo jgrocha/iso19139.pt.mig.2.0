@@ -20,7 +20,7 @@
     
     <elements>
 		<gmd:language>
-			<gmd:LanguageCode codeList="#LanguageCode" codeListValue="por">|por|Português</gmd:LanguageCode>
+			<gmd:LanguageCode codeList="#LanguageCode" codeListValue="por">Portuguese</gmd:LanguageCode>
 		</gmd:language>	
     </elements>
         
